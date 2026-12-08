@@ -2,8 +2,10 @@
 
 - **Project Name:** DraftForge C9
 - **Tagline:** Fearless Draft Organizer & Automated Macro Scouting Engine for Pro LoL Coaching Staff
+- **Public GitHub Repo:** https://github.com/ntnfit/draftforge-c9
+- **Live Public Demo URL:** https://ntnfit.github.io/draftforge-c9/
 - **Category:** Category 2 (LoL) — League of Legends Macro Scouting & Draft Management System ($6,000 1st / $2,000 Runner-up)
-- **Bonus Prize:** Best AI-Powered Workflow Story ($1,000) — link to `WORKFLOW_STORY.md` in repo
+- **Bonus Prize:** Best AI-Powered Workflow Story ($1,000) — https://github.com/ntnfit/draftforge-c9/blob/main/WORKFLOW_STORY.md
 
 ## Inspiration
 In 2025–2026, professional League of Legends adopted **Fearless Draft** across major Bo3/Bo5 series. Suddenly, static spreadsheets broke down: coaches now have to track up to 40 locked-out champions by Game 5 while simultaneously counter-scouting opponent early jungle pathing, Voidgrub/Dragon priorities, and shrinking comfort pools. **DraftForge C9** replaces spreadsheet chaos with a unified Fearless Draft war room and automated macro scouting engine.
